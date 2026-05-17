@@ -1,0 +1,94 @@
+/* frontend/style.css */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: #1a1a24;
+    color: #ffffff;
+    margin: 0;
+    padding: 16px;
+    display: flex;
+    justify-content: center;
+}
+
+#app {
+    width: 100%;
+    max-width: 480px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+h1 {
+    font-size: 26px;
+    margin-bottom: 4px;
+    color: #ff4757;
+}
+
+.subtitle {
+    color: #a4b0be;
+    font-size: 14px;
+    margin: 0;
+}
+
+.pose-card {
+    background: #2f3542;
+    border-radius: 16px;
+    padding: 16px;
+    margin-bottom: 16px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    border: 1px solid #3e4453;
+}
+
+.pose-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.pose-header h3 {
+    margin: 0;
+    font-size: 18px;
+    color: #ffa502;
+}
+
+.difficulty {
+    font-size: 12px;
+    background: #1e222b;
+    padding: 4px 8px;
+    border-radius: 20px;
+}
+
+.pose-desc {
+    font-size: 14px;
+    color: #f1f2f6;
+    line-height: 1.5; /* ТУТ ВИПРАВЛЕНО */
+    margin: 0 0 16px 0;
+}
+
+.pose-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    color: #a4b0be;
+}
+
+.fav-btn {
+    background: none;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.fav-btn:active {
+    transform: scale(1.3);
+}
+
+.loader, .error {
+    text-align: center;
+    padding: 40px;
+    color: #a4b0be;
+}
